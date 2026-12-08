@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/charan270469/leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/charan270469/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0303-range-sum-query-immutable](https://github.com/charan270469/leetcode/tree/master/0303-range-sum-query-immutable) |
+| [0322-coin-change](https://github.com/charan270469/leetcode/tree/master/0322-coin-change) |
 | [0349-intersection-of-two-arrays](https://github.com/charan270469/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/charan270469/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/charan270469/leetcode/tree/master/0414-third-maximum-number) |
@@ -348,6 +349,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0127-word-ladder](https://github.com/charan270469/leetcode/tree/master/0127-word-ladder) |
 | [0200-number-of-islands](https://github.com/charan270469/leetcode/tree/master/0200-number-of-islands) |
+| [0322-coin-change](https://github.com/charan270469/leetcode/tree/master/0322-coin-change) |
 | [0542-01-matrix](https://github.com/charan270469/leetcode/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/charan270469/leetcode/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/charan270469/leetcode/tree/master/0733-flood-fill) |
@@ -364,6 +366,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/charan270469/leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0198-house-robber](https://github.com/charan270469/leetcode/tree/master/0198-house-robber) |
+| [0322-coin-change](https://github.com/charan270469/leetcode/tree/master/0322-coin-change) |
 | [0542-01-matrix](https://github.com/charan270469/leetcode/tree/master/0542-01-matrix) |
 | [0647-palindromic-substrings](https://github.com/charan270469/leetcode/tree/master/0647-palindromic-substrings) |
 | [0746-min-cost-climbing-stairs](https://github.com/charan270469/leetcode/tree/master/0746-min-cost-climbing-stairs) |
@@ -440,4 +443,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/charan270469/leetcode/tree/master/0005-longest-palindromic-substring) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/charan270469/leetcode/tree/master/0322-coin-change) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0322-coin-change](https://github.com/charan270469/leetcode/tree/master/0322-coin-change) |
 <!---LeetCode Topics End-->
