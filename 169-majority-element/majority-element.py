@@ -1,6 +1,20 @@
-class Solution:
-    def majorityElement(self, nums: List[int]) -> int:
-        from collections import Counter
-        counter = Counter(nums)
-        most_common = counter.most_common(1)[0][0]
-        return most_common
+class Solution(object):
+    def majorityElement(self, nums):
+        el = 0
+        ct = 0
+
+        for i in range(len(nums)):
+            if ct == 0:
+                ct = 1
+                el = nums[i]
+            elif nums[i] == el:
+                ct += 1
+            else:
+                ct -= 1
+        ct1=0
+        for i in nums:
+            if i == i:
+                ct1+=1
+        if ct1 > len(nums)//2:
+            return el
+        return -1
